@@ -1,0 +1,26 @@
+# 忽略编译产物
+build/
+devel/
+install/
+log/
+.catkin_workspace
+
+# 忽略所有的 Python 编译文件
+**/__pycache__/
+*.pyc
+
+# 忽略 C++ 编译文件
+*.o
+*.so
+*.a
+
+# 忽略本地编辑器配置
+.vscode/
+.idea/
+.DS_Store
+
+# 忽略 catkin_tools 专属的编译生成物
+.catkin_tools/
+logs/
+bin/
+
